@@ -22,7 +22,7 @@ jobs:
                         # since the tag push is what triggered this workflow)
 
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
 
